@@ -1,0 +1,5 @@
+{
+  "name": "Copy of HSE Observation & Hazard Alert App",
+  "description": "An application for logging Health, Safety, and Environment (HSE) observations, analyzing risks with AI, and generating hazard alerts. It provides a structured way to manage safety reports from initial observation to corrective action.",
+  "requestFramePermissions": []
+}
